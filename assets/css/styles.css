@@ -770,9 +770,7 @@ a.btn:hover {
   .portfolio-section .item-inner .content .meta {
     color: rgba(255, 255, 255, 0.8);
     font-size: 14px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap
+    white-space: normal;
   }
 
   .portfolio-section .item-inner .content .link {
@@ -1167,9 +1165,7 @@ a.btn:hover {
     color: rgba(255, 255, 255, 0.8);
     font-size: 14px;
     max-width: 300px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap
+    white-space: normal;
   }
   .portfolio-section .item-inner .content .link {
     margin-top: 5px;

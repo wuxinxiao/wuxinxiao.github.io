@@ -13,7 +13,9 @@ const paperData = [
       author={Shang, Zirui and Wu, Xinxiao and Yang, Shuo},
       journal={International Journal of Computer Vision},
       year={2026},
-      note={Accepted for publication}
+      volume={134},
+      pages={482},
+      doi={10.1007/s11263-026-03083-9}
       }`
     },
     // {
@@ -27,6 +29,22 @@ const paperData = [
     //     site: "",
     //     bibtex: ``
     // },
+    {
+        type: 'conference',
+        title: "EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding",
+        authors: "Zeqi Liu, Rongjiang Zhu, Junyu Chen, Shuo Yang, Xinxiao Wu.",
+        venue: "AAAI Conference on Artificial Intelligence (AAAI), 2027",
+        img: "assets/images/project/eeafford.png",
+        pdf: "assets/papers/2027/AAAI_EEAfford.pdf",
+        code: "https://github.com/N6isy/EEAfford",
+        dataset: "https://huggingface.co/datasets/liuzhuoqing/EEAfford-Dataset",
+        bibtex: `@inproceedings{liu2027eeafford,
+  title = {{EEAfford}: A Benchmark for Multi-End-Effector {3D} Affordance Grounding},
+  author = {Liu, Zeqi and Zhu, Rongjiang and Chen, Junyu and Yang, Shuo and Wu, Xinxiao},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year = {2027}
+}`
+    },
     {
         type: 'conference',
         title: "AmbiRefer3D: 3D Visual Grounding with Referential Ambiguity",
@@ -46,7 +64,7 @@ const paperData = [
     {
         type: 'conference',
         title: "VUDG: A Dataset for Video Understanding Domain Generalization",
-        authors: "Ziyi Wang, Zhi Gao, Boxuan Yu, Zirui Dai, Yuxiang Song, Qingyuan Lu, Jin Chen, Xinxiao Wu.",
+        authors: "Ziyi Wang, Zhi Gao, Boxuan Yu, Zirui Dai, Peiyao Wang, Yuxiang Song, Qingyuan Lu, Jin Chen, Xinxiao Wu.",
         venue: "International Conference on Learning Representations (ICLR), 2026",
         img: "assets/images/portfolio/portfolio-54.png",
         pdf: "assets/papers/2026/VUDG_camera_ready.pdf",
@@ -87,7 +105,7 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
         authors: "Zirui Shang, Yubo Zhu, Hongxi Li, Shuo Yang, Xinxiao Wu.",
         venue: "AAAI Conference on Artificial Intelligence (AAAI), 2025",
         img: "assets/images/portfolio/portfolio-52.png",
-        pdf: "https://arxiv.org/pdf/2412.08357",
+        pdf: "assets/papers/2025/AAAI_Video_Summarization_DDPM.pdf",
         code: "",
         bibtex: `@inproceedings{shang2025video,
       title={Video Summarization Using Denoising Diffusion Probabilistic Model},
@@ -441,14 +459,15 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
         img: "assets/images/portfolio/portfolio-11.jpg",
         pdf: "assets/papers/2019/Action_Pattern_Trees.pdf",
         code: "",
-        bibtex: `@article{song2018temporal,
+        bibtex: `@article{song2019temporal,
         title={Temporal action localization in untrimmed videos using action pattern trees},
         author={Song, Hao and Wu, Xinxiao and Zhu, Bing and Wu, Yuwei and Chen, Mei and Jia, Yunde},
         journal={IEEE Transactions on Multimedia},
         volume={21},
         number={3},
         pages={717--730},
-        year={2018},
+        year={2019},
+        doi={10.1109/TMM.2018.2866370},
         publisher={IEEE}
       }`
     },
@@ -554,7 +573,13 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
         img: "assets/images/portfolio/portfolio-47.jpg",
         pdf: "assets/papers/2025/ICCV_LAMP.pdf",
         code: "https://github.com/Mengxiao-Tian/LAMP",
-        bibtex: ``
+        bibtex: `@inproceedings{tian2025llm,
+  title = {{LLM}-enhanced Action-aware Multi-modal Prompt Tuning for Image-Text Matching},
+  author = {Tian, Mengxiao and Wu, Xinxiao and Yang, Shuo},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages = {20748--20757},
+  year = {2025}
+}`
     },
     {
         type: 'conference',
@@ -565,7 +590,14 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
         pdf: "assets/papers/2025/IJCAI_METOR.pdf",
         code: "",
         site: "https://wangyongqi558.github.io/",
-        bibtex: ``
+        bibtex: `@inproceedings{wang2025metor,
+  title = {{METOR}: A Unified Framework for Mutual Enhancement of Objects and Relationships in Open-vocabulary Video Visual Relationship Detection},
+  author = {Wang, Yongqi and Wu, Xinxiao and Yang, Shuo},
+  booktitle = {Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence},
+  pages = {2000--2008},
+  year = {2025},
+  doi = {10.24963/ijcai.2025/223}
+}`
     },
     {
         type: 'conference',
@@ -580,13 +612,20 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
     {
         type: 'conference',
         title: "Multi-Modal Prompting for Open-Vocabulary Video Visual Relationship Detection.",
-        authors: "Shuo Yang, Yongqi Wang, Xinxiao Wu.",
+        authors: "Shuo Yang, Yongqi Wang, Xiaofeng Ji, Xinxiao Wu.",
         venue: "AAAI Conference on Artificial Intelligence (AAAI), 2024",
         img: "assets/images/portfolio/portfolio-40.jpg",
         pdf: "assets/papers/2024/AAAI_2024_open_vocabulary_video_relationship_detection.pdf",
         code: "https://github.com/wangyongqi558/MMP_OV_VidVRD",
         site: "https://wangyongqi558.github.io/",
-        bibtex: ``
+        bibtex: `@inproceedings{yang2024multimodal,
+  title = {Multi-Modal Prompting for Open-Vocabulary Video Visual Relationship Detection},
+  author = {Yang, Shuo and Wang, Yongqi and Ji, Xiaofeng and Wu, Xinxiao},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  pages = {6513--6521},
+  year = {2024},
+  doi = {10.1609/aaai.v38i7.28472}
+}`
     },
     {
         type: 'conference',
@@ -596,7 +635,14 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
         img: "assets/images/portfolio/portfolio-38.jpg",
         pdf: "assets/papers/2023/MM2023-3653.pdf",
         code: "https://github.com/shuoyang129/Distrbution-based-Frame-Supervised-LDAL",
-        bibtex: ``
+        bibtex: `@inproceedings{yang2023probability,
+  title = {Probability Distribution Based Frame-supervised Language-driven Action Localization},
+  author = {Yang, Shuo and Shang, Zirui and Wu, Xinxiao},
+  booktitle = {Proceedings of the 31st ACM International Conference on Multimedia},
+  pages = {5164--5173},
+  year = {2023},
+  doi = {10.1145/3581783.3612512}
+}`
     },
     {
         type: 'conference',
@@ -606,28 +652,30 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
         img: "assets/images/portfolio/portfolio-35.jpg",
         pdf: "assets/papers/2023/Meta-causal.pdf",
         code: "https://github.com/zhigao2017/Meta-causal",
-        bibtex: `@article{chen2022meta,
-      title={Meta-causal Learning for Single Domain Generalization},
-      author={Jin Chen, Zhi Gao, Xinxiao Wu, Jiebo Luo},
-      journal={IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
-      year={2023},
-      publisher={IEEE}
-    }`
+        bibtex: `@inproceedings{chen2023meta,
+  title = {Meta-causal Learning for Single Domain Generalization},
+  author = {Chen, Jin and Gao, Zhi and Wu, Xinxiao and Luo, Jiebo},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages = {7683--7692},
+  year = {2023}
+}`
     },
     {
         type: 'conference',
-        title: "Entity-aware and Motion-aware Transformers for Language-driven Action Localization in Videos.",
+        title: "Entity-aware and Motion-aware Transformers for Language-driven Action Localization.",
         authors: "Shuo Yang, Xinxiao Wu.",
         venue: "International Joint Conference on Artificial Intelligence (IJCAI), 2022",
         img: "assets/images/portfolio/portfolio-32.jpg",
         pdf: "assets/papers/2022/EAMAT.pdf",
         code: "https://github.com/shuoyang129/EAMAT",
-        bibtex: `@article{lin2022adaptive,
-      title={Entity-aware and Motion-aware Transformers for Language-driven Action Localization in Videos},
-      author={Shuo Yang, Xinxiao Wu},
-      booktitle={2022 International Joint Conference on Artificial Intelligence (IJCAI)},
-      year={2022}
-    }`
+        bibtex: `@inproceedings{yang2022entity,
+  title = {Entity-aware and Motion-aware Transformers for Language-driven Action Localization},
+  author = {Yang, Shuo and Wu, Xinxiao},
+  booktitle = {Proceedings of the Thirty-First International Joint Conference on Artificial Intelligence},
+  pages = {1552--1558},
+  year = {2022},
+  doi = {10.24963/ijcai.2022/216}
+}`
     },
     {
         type: 'conference',
@@ -653,12 +701,14 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
         img: "assets/images/portfolio/portfolio-30.jpg",
         pdf: "assets/papers/2022/I2VSGG.pdf",
         code: "https://github.com/Ego-J/I2VSGG",
-        bibtex: `@article{chen2022image,
-      title={Adaptive Image-to-video Scene Graph Generation via Knowledge Reasoning and Adversarial Learning},
-      author={Jin Chen, Xiaofeng Ji, Xinxiao Wu,
-      booktitle={The Thirty-Sixth {AAAI} Conference on Artificial Intelligence, {AAAI} 2022},
-      year={2022},
-    }`
+        bibtex: `@inproceedings{chen2022adaptive,
+  title = {Adaptive Image-to-video Scene Graph Generation via Knowledge Reasoning and Adversarial Learning},
+  author = {Chen, Jin and Ji, Xiaofeng and Wu, Xinxiao},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  pages = {276--284},
+  year = {2022},
+  doi = {10.1609/aaai.v36i1.19903}
+}`
     },
     {
         type: 'conference',
@@ -703,7 +753,7 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
       author    = {Jin Chen and Xinxiao Wu and Yao Hu and Jiebo Luo},
       title     = {Spatial-temporal Causal Inference for Partial Image-to-video Adaptation},
       booktitle = {The Thirty-Fifth {AAAI} Conference on Artificial Intelligence, {AAAI} 2021},
-      pages     = {online},
+      pages     = {1027--1035},
       publisher = {{AAAI} Press},
       year      = {2021}
     }`
@@ -720,7 +770,7 @@ url={https://openreview.net/forum?id=0mUiXz1TNq}
         author    = {Xinxiao Wu and Jianwei Zhao and Ruiqi Wang},
         title     = {Anticipating Future Relations via Graph Growing for Action Prediction},
         booktitle = {The Thirty-Fifth {AAAI} Conference on Artificial Intelligence, {AAAI} 2021},
-        pages     = {online},
+        pages     = {2952--2960},
         publisher = {{AAAI} Press},
         year      = {2021}
      }`

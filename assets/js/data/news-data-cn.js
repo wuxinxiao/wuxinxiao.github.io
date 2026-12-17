@@ -1,5 +1,7 @@
 const newsDataCn = [
     // { date: "", content: "" },
+    { date: "2026-12-17", content: "成易林、王泳棋论文“Multi-modal Open-vocabulary Video Visual Relationship Detection”被The 15th International Conference on Learning Representations (ICLR2027) 录用，祝贺易林和泳棋！" },
+    { date: "2026-12-01", content: "刘泽琦、朱荣江论文“EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding”被The 41st AAAI Conference on Artificial Intelligence (AAAI2027) 录用，祝贺泽琦和荣江！" },
     { date: "2026-09-30", content: "尚子睿论文“LLM-powered Query Expansion for Enhancing Boundary Prediction in Language-driven Action Localization”被International Journal of Computer Vision (IJCV) 录用，祝贺子睿！" },
     { date: "2026-05-18", content: "陈宇阳、李鸿熙论文“Challenging and Enhancing the Reasoning Capacity of Multimodal LLMs in Context-violating Images”被Pattern Recognition (PR) 录用，祝贺宇阳和鸿熙！" },
     { date: "2026-05-01", content: "朱荣江、刘泽琦论文“AmbiRefer3D: 3D Visual Grounding with Referential Ambiguity”被The 43rd International Conference on Machine Learning (ICML2026) 录用，祝贺荣江和泽琦！" },

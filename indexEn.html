@@ -119,22 +119,16 @@
 	
 	<section id="SelectedPublications-section" class="portfolio-section section">
 		<h2 class="section-title">Publications</h2>
-		<h3 class="subsection-title" style="margin-top: 1.0rem;">Journal</h3>
-		<div class="items-wrapper-journal isotope row" id="items-wrapper" style="height: auto;">
-			<!-- Journal items will be loaded from assets/js/site-data.js -->
-		</div><!-- item-wrapper-journal-->
+		<h3 class="subsection-title" style="margin-top: 1.0rem;">Conference</h3>
+		<div class="items-wrapper-paper isotope row" id="conference-papers" style="height: auto;"></div>
 		<div class="text-center load-more-wrapper">
-			<a href="javascript:void(0)" id="load-more-items" class="btn-load-more" onclick="loadMoreJournalItems()">More Journal Article</a>
-		</div><!--//item-wrapper-->
-		<h3 class="subsection-title">Conference</h3>
-		<div class="items-wrapper-paper isotope row" id="items-wrapper" style="height: auto;">
-			<!-- Conference items will be loaded from assets/js/site-data.js -->
-		</div><!--//item-wrapper-->
-		
-		<div class="text-center load-more-wrapper">
-			<a href="javascript:void(0)" id="load-more-items" class="btn-load-more" onclick="loadMorePaperItems()">More Conference Paper</a>
+			<a href="javascript:void(0)" class="btn-load-more" onclick="loadMorePaperItems()">More Conference Papers</a>
 		</div>
-		
+		<h3 class="subsection-title">Journal</h3>
+		<div class="items-wrapper-journal isotope row" id="journal-papers" style="height: auto;"></div>
+		<div class="text-center load-more-wrapper">
+			<a href="javascript:void(0)" class="btn-load-more" onclick="loadMoreJournalItems()">More Journal Articles</a>
+		</div>
 	</section><!--//section-->
 
 	<section id="ProjectPages-section" class="project-section section">
@@ -299,6 +293,7 @@
 
         paperData.forEach((paper, index) => {
             let codeLink = paper.code ? `<a href="${paper.code}" class="btn-paper-link"><i class="fa fa-code"></i>Code</a>` : '';
+            let datasetLink = paper.dataset ? `<a href="${paper.dataset}" class="btn-paper-link"><i class="fa fa-database"></i>Dataset</a>` : '';
             let siteLink = paper.site ? `<a href="${paper.site}" class="btn-paper-link"><i class="fa fa-globe"></i>Project Page</a>` : '';
             let bibtexLink = `<a data-toggle="modal" data-target="#citeModal" data-whatever="${index}" class="btn-paper-link"><i class="fa fa-quote-left"></i>BibTeX</a>`;
             let pdfLink = paper.pdf ? `<a href="${paper.pdf}" class="btn-paper-link"><i class="fa fa-file-pdf-o"></i>PDF</a>` : '';
@@ -319,6 +314,7 @@
                         <div class="link">
                             ${pdfLink}
                             ${codeLink}
+                            ${datasetLink}
                             ${siteLink}
                             ${bibtexLink}
                         </div>
