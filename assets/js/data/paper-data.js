@@ -2,6 +2,24 @@ const paperData = [
     // --- Journal Papers ---
     {
         type: 'journal',
+        title: "Challenging and enhancing the reasoning capacity of multimodal LLMs in context-violating images",
+        authors: "Yuyang Chen, Hongxi Li, Qiyuan Cheng, Xinxiao Wu.",
+        venue: "Pattern Recognition (PR), 2026",
+        img: "assets/images/project/contextualbench.png",
+        pdf: "assets/papers/2026/PR_ContextualBench.pdf",
+        code: "",
+        bibtex: `@article{chen2026challenging,
+  title = {Challenging and Enhancing the Reasoning Capacity of Multimodal LLMs in Context-Violating Images},
+  author = {Chen, Yuyang and Li, Hongxi and Cheng, Qiyuan and Wu, Xinxiao},
+  journal = {Pattern Recognition},
+  volume = {180},
+  pages = {114023},
+  year = {2026},
+  doi = {10.1016/j.patcog.2026.114023}
+}`
+    },
+    {
+        type: 'journal',
         title: "LLM-powered Query Expansion for Enhancing Boundary Prediction in Language-driven Action Localization",
         authors: "Zirui Shang, Xinxiao Wu, Shuo Yang.",
         venue: "International Journal of Computer Vision (IJCV), 2026",
