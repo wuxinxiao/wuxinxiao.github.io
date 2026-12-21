@@ -1,5 +1,6 @@
 const newsDataEn = [
-    { date: "2026-12-17", content: "Yilin Cheng and Yongqi Wang's paper “Multi-modal Open-vocabulary Video Visual Relationship Detection” was accepted by the 15th International Conference on Learning Representations (ICLR2027). Congratulations!" },
+
+    { date: "2026-12-21", content: "Yunteng Tan's paper “Enhancing Web Agents with a Hierarchical Memory Tree for Cross-Website Generalization” was accepted by Pattern Recognition (PR). Congratulations!" },    { date: "2026-12-17", content: "Yilin Cheng and Yongqi Wang's paper “Multi-modal Open-vocabulary Video Visual Relationship Detection” was accepted by the 15th International Conference on Learning Representations (ICLR2027). Congratulations!" },
     { date: "2026-12-01", content: "Zeqi Liu and Rongjiang Zhu's paper “EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding” was accepted by the 41st AAAI Conference on Artificial Intelligence (AAAI2027). Congratulations!" },
     { date: "2026-09-30", content: "Zirui Shang's paper “LLM-powered Query Expansion for Enhancing Boundary Prediction in Language-driven Action Localization” was accepted by International Journal of Computer Vision (IJCV). Congratulations!" },
     { date: "2026-05-18", content: "Yuyang Chen and Hongxi Li's paper “Challenging and Enhancing the Reasoning Capacity of Multimodal LLMs in Context-violating Images” was accepted by Pattern Recognition (PR). Congratulations!" },
