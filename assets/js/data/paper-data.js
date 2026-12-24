@@ -56,6 +56,7 @@ const paperData = [
         pdf: "assets/papers/2027/AAAI_EEAfford.pdf",
         code: "https://github.com/N6isy/EEAfford",
         dataset: "https://huggingface.co/datasets/liuzhuoqing/EEAfford-Dataset",
+        site: "https://n6isy.github.io/EEAfford-page/",
         bibtex: `@inproceedings{liu2027eeafford,
   title = {{EEAfford}: A Benchmark for Multi-End-Effector {3D} Affordance Grounding},
   author = {Liu, Zeqi and Zhu, Rongjiang and Chen, Junyu and Yang, Shuo and Wu, Xinxiao},
