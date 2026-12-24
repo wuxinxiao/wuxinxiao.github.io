@@ -1543,11 +1543,11 @@ a.btn:hover {
 /* =======================================
    Project Pages Section (.project-section)
    Style: Frosted Glass | 16:9 aspect ratio
-   Cards: 3-per-row desktop, 1-per-row mobile
+   Cards: 2-per-row desktop, 1-per-row mobile
 ======================================= */
 .project-section .project-cards-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
     margin-top: 4px;
 }
@@ -1592,10 +1592,10 @@ a.btn:hover {
     bottom: 0;
     left: 0;
     right: 0;
-    height: 68px;
+    height: min(34%, 68px);
     backdrop-filter: blur(12px) saturate(130%);
     -webkit-backdrop-filter: blur(12px) saturate(130%);
-    background: rgba(0, 0, 0, 0.30);
+    background: rgba(0, 0, 0, 0.55);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -1646,8 +1646,23 @@ a.btn:hover {
 }
 
 @media (max-width: 991px) {
-    .project-section .project-cards-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .project-card .pc-glass {
+        padding: 0 12px;
+    }
+
+    .project-card .pc-title {
+        white-space: normal;
+        font-size: 15px;
+    }
+
+    .project-card:hover .pc-title {
+        font-size: 17px;
+        margin-bottom: 6px;
+    }
+
+    .project-card .pc-desc {
+        font-size: 14px;
+        line-height: 1.35;
     }
 }
 

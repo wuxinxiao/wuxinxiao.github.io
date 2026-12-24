@@ -1,5 +1,13 @@
 const projectData = [
     {
+        name: "具身智能",
+        nameEn: "Embodied Intelligence",
+        description: "EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding",
+        descriptionEn: "EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding",
+        bg: "assets/images/project/eeafford-figure2.png",
+        url: "https://n6isy.github.io/EEAfford-page/"
+    },
+    {
         name: "视频理解领域泛化",
         nameEn: "Video Understanding Domain Generalization",
         description: "VUDG: A Dataset for Video Understanding Domain Generalization",
